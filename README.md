@@ -28,6 +28,7 @@ I've worked with clients across healthcare, dentistry, real estate, automotive, 
 
 ## Selected experience
 
+- **Junior Software Engineer · Sixth Summit Development Inc. · Dec 2026–Present**
 - **Founder · Skyline Dynamics Inc. · Mar 2025–Sep 2026:** Led an international team of 15–20 people serving US clients. Generated **US$300,000+ in earned revenue** and secured **US$500,000+ in signed contract value**. Handled company operations, budgeting, client priorities, and coordinated business, creative, and technical delivery. Earned revenue and signed contract value are separate measures.
 - **Software Consultant & Project Coordinator · Bison Onward Consulting Center LLC · Mar 2024–Sep 2026:** Gathered requirements, joined client meetings, summarized recommendations, delegated work, and helped coordinate agile delivery alongside hands-on software consulting.
 - **Developer / Consultant / Agency Lead · Upwork · Apr 2023–Jun 2025:** Coordinated an 8–10-person specialist team across front-end, back-end, AI/ML, and DevOps, with approximately **US$50,000 in agency revenue**. End month and revenue are estimates.
